@@ -1,0 +1,7 @@
+/.snakemake/
+/data/
+/results/
+/figures/
+/logs/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,67 @@
+name: 1002 Yeast Genomes
+on:
+  workflow_dispatch:
+    inputs:
+      analysis:
+        description: Análisis a ejecutar
+        type: choice
+        options:
+          - Poblacional
+          - Diez cepas con un millón de pares cada una
+          - Diez cepas con FASTQ completos
+        default: Poblacional
+
+permissions:
+  contents: read
+
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-version: 25.3.1-0
+          activate-environment: yeast-workflow
+          environment-file: environment.yml
+      - name: Seleccionar objetivo y comprobar dependencias
+        env:
+          ANALYSIS: ${{ inputs.analysis }}
+        run: |
+          conda config --set channel_priority strict
+          TARGET=all
+          PAIRS=0
+          case "$ANALYSIS" in
+            Poblacional) TARGET=published ;;
+            "Diez cepas con un millón de pares cada una") PAIRS=1000000 ;;
+          esac
+          echo "YEAST_TARGET=$TARGET" >> "$GITHUB_ENV"
+          echo "YEAST_PAIRS=$PAIRS" >> "$GITHUB_ENV"
+          snakemake --dry-run --cores 4 --config read_pairs="$PAIRS" -- "$TARGET"
+      - name: Ejecutar Snakemake
+        run: snakemake --use-conda --cores 4 --resources downloads=2 mem_mb=6000 --rerun-incomplete --printshellcmds --config read_pairs="$YEAST_PAIRS" -- "$YEAST_TARGET"
+      - name: Adjuntar resultados y bitácoras
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: yeast-results
+          if-no-files-found: warn
+          path: |
+            figures/
+            results/metadata/
+            results/qc/
+            results/alignment/*.txt
+            results/alignment/*.tsv
+            results/variants/*.tsv
+            results/variants/*.html
+            results/variants/variants.filtered.vcf.gz*
+            results/variants/variants.annotated.vcf.gz*
+            results/*/gwas.tsv
+            results/*/interpretacion.md
+            results/*/top10_annotations.tsv
+            results/*/sample_matching_report.tsv
+            logs/

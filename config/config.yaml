@@ -1,0 +1,13 @@
+project: ERP014555
+n_raw_samples: 10
+trait: YPDNACL15M
+base_url: http://1002genomes.u-strasbg.fr/files
+reference_url: https://ftp.ensembl.org/pub/release-105/fasta/saccharomyces_cerevisiae/dna/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa.gz
+gff_url: https://ftp.ensembl.org/pub/release-105/gff3/saccharomyces_cerevisiae/Saccharomyces_cerevisiae.R64-1-1.105.gff3.gz
+metadata_url: https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-018-0030-5/MediaObjects/41586_2018_30_MOESM3_ESM.xls
+min_mapped_percent: 70
+min_mean_depth: 5
+min_chromosome_breadth: 50
+read_pairs: 0
+max_probe_bytes: 100663296
+gtf_url: https://ftp.ensembl.org/pub/release-105/gtf/saccharomyces_cerevisiae/Saccharomyces_cerevisiae.R64-1-1.105.gtf.gz

@@ -1,0 +1,17 @@
+parameter	value
+organism	Saccharomyces cerevisiae
+reference	S288C R64-1-1, Ensembl 105
+raw_study	ERP014555
+raw_samples	10
+paired_reads_per_sample	1000000
+trait	YPDNACL15M
+published_PCs	3
+fastq_PCs	2
+snakemake	8.25.5
+fastp	0.23.4
+multiqc	1.25.1
+bwa	0.7.18
+samtools	1.21
+bcftools	1.21
+snpEff	5.2
+plink2	2.0.0a.6.9

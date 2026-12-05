@@ -1,0 +1,404 @@
+SOURCE_FID	IID	phenotype_id	GROWTH	FID	PC1	PC2	PC3	status
+AAA	AAA	AAA	0.237529826					fuera_cohorte_diploide_euploide
+AAB	AAB	AAB	0.016411108					fuera_cohorte_diploide_euploide
+AAD	AAD	AAD	0.156154632					fuera_cohorte_diploide_euploide
+AAE	AAE	AAE	0.178643662					fuera_cohorte_diploide_euploide
+AAG	AAG	AAG	0.145580845					fuera_cohorte_diploide_euploide
+AAH	AAH	AAH	0.249849071					fuera_cohorte_diploide_euploide
+AAI	AAI	AAI	0.075563812					fuera_cohorte_diploide_euploide
+AAK	AAK	AAK	0.217968766					fuera_cohorte_diploide_euploide
+AAL	AAL	AAL	0.104588789					fuera_cohorte_diploide_euploide
+AAM	AAM	AAM	0.135707211					fuera_cohorte_diploide_euploide
+AAN	AAN	AAN	0.118260821					fuera_cohorte_diploide_euploide
+AAQ	AAQ	AAQ	0.270945502					fuera_cohorte_diploide_euploide
+AAR	AAR	AAR	0.071634555					fuera_cohorte_diploide_euploide
+AAS	AAS	AAS	0.155567089					fuera_cohorte_diploide_euploide
+AAT	AAT	AAT	0.103495919					fuera_cohorte_diploide_euploide
+AAV	AAV	AAV	0.067236616					fuera_cohorte_diploide_euploide
+ABA	ABA	ABA	0.095298388					fuera_cohorte_diploide_euploide
+ABB	ABB	ABB	0.268154949					fuera_cohorte_diploide_euploide
+ABC	ABC	ABC						fuera_cohorte_diploide_euploide
+ABD	ABD	ABD	0.32483818					fuera_cohorte_diploide_euploide
+ABE	ABE	ABE	0.187240176					fuera_cohorte_diploide_euploide
+ABF	ABF	ABF						fuera_cohorte_diploide_euploide
+ABG	ABG	ABG	0.268759148					fuera_cohorte_diploide_euploide
+ABH	ABH	ABH	0.135172991					fuera_cohorte_diploide_euploide
+ABI	ABI	ABI	0.317689156					fuera_cohorte_diploide_euploide
+ABK	ABK	ABK	0.13043295					fuera_cohorte_diploide_euploide
+ABL	ABL	ABL	0.117221094					fuera_cohorte_diploide_euploide
+ABM	ABM	ABM	0.120874738					fuera_cohorte_diploide_euploide
+ABP	ABP	ABP	0.131032332					fuera_cohorte_diploide_euploide
+ABQ	ABQ	ABQ	0.464810063					fuera_cohorte_diploide_euploide
+ABR	ABR	ABR	0.433605299					fuera_cohorte_diploide_euploide
+ABS	ABS	ABS	0.33572297					fuera_cohorte_diploide_euploide
+ABT	ABT	ABT	0.085354886					fuera_cohorte_diploide_euploide
+ABV	ABV	ABV	0.213938676					fuera_cohorte_diploide_euploide
+ACA	ACA	ACA	0.128537785					fuera_cohorte_diploide_euploide
+ACB	ACB	ACB	0.131527167					fuera_cohorte_diploide_euploide
+ACC	ACC	ACC	0.166818188					fuera_cohorte_diploide_euploide
+ACD	ACD	ACD	0.108003659					fuera_cohorte_diploide_euploide
+ACF	ACF	ACF	0.129169238					fuera_cohorte_diploide_euploide
+ACG	ACG	ACG	0.1722227					fuera_cohorte_diploide_euploide
+ACH	ACH	ACH	0.173801957					fuera_cohorte_diploide_euploide
+ACI	ACI	ACI	0.131808711					fuera_cohorte_diploide_euploide
+ACK	ACK	ACK	0.307418252					fuera_cohorte_diploide_euploide
+ACL	ACL	ACL	0.238249116					fuera_cohorte_diploide_euploide
+ACM	ACM	ACM	0.395291892					fuera_cohorte_diploide_euploide
+ACN	ACN	ACN	0.280976919					fuera_cohorte_diploide_euploide
+ACP	ACP	ACP	0.211323031					fuera_cohorte_diploide_euploide
+ACQ	ACQ	ACQ	0.117303689					fuera_cohorte_diploide_euploide
+ACR	ACR	ACR	0.142715159					fuera_cohorte_diploide_euploide
+ACS	ACS	ACS	0.238844213					fuera_cohorte_diploide_euploide
+ACT	ACT	ACT	0.20114638					fuera_cohorte_diploide_euploide
+ACV	ACV	ACV	0.204834304					fuera_cohorte_diploide_euploide
+ADA	ADA	ADA	0.128562837					fuera_cohorte_diploide_euploide
+ADB	ADB	ADB	0.268968239					fuera_cohorte_diploide_euploide
+ADC	ADC	ADC	0.248063754					fuera_cohorte_diploide_euploide
+ADD	ADD	ADD	0.252570978					fuera_cohorte_diploide_euploide
+ADE	ADE	ADE	0.173081645					fuera_cohorte_diploide_euploide
+ADF	ADF	ADF	0.135567182					fuera_cohorte_diploide_euploide
+ADG	ADG	ADG	0.133926513					fuera_cohorte_diploide_euploide
+ADH	ADH	ADH	0.287500925					fuera_cohorte_diploide_euploide
+ADI	ADI	ADI	0.153843737					fuera_cohorte_diploide_euploide
+ADK	ADK	ADK	0.101011861					fuera_cohorte_diploide_euploide
+ADL	ADL	ADL	0.277210598					fuera_cohorte_diploide_euploide
+ADN	ADN	ADN	0.262093131					fuera_cohorte_diploide_euploide
+ADP	ADP	ADP	0.475510849					fuera_cohorte_diploide_euploide
+ADQ	ADQ	ADQ	0.07658592					fuera_cohorte_diploide_euploide
+ADR	ADR	ADR	0.341181899					fuera_cohorte_diploide_euploide
+ADT	ADT	ADT	0.17157736					fuera_cohorte_diploide_euploide
+ADV	ADV	ADV	0.028814024					fuera_cohorte_diploide_euploide
+AEA	AEA	AEA	0.006329114					fuera_cohorte_diploide_euploide
+AEB	AEB	AEB	0.051282063					fuera_cohorte_diploide_euploide
+AEC	AEC	AEC	0.040827288					fuera_cohorte_diploide_euploide
+AEE	AEE	AEE	0.123315222					fuera_cohorte_diploide_euploide
+AEF	AEF	AEF	0.091123521					fuera_cohorte_diploide_euploide
+AEG	AEG	AEG	0.155636873					fuera_cohorte_diploide_euploide
+AEH	AEH	AEH	0.058184465					fuera_cohorte_diploide_euploide
+AEI	AEI	AEI	0.054334212					fuera_cohorte_diploide_euploide
+AEK	AEK	AEK	0.019633508					fuera_cohorte_diploide_euploide
+AEM	AEM	AEM	0.039876761					fuera_cohorte_diploide_euploide
+AEN	AEN	AEN	0.059454996					fuera_cohorte_diploide_euploide
+AEQ	AEQ	AEQ	0.0					fuera_cohorte_diploide_euploide
+AER	AER	AER	0.296433863					fuera_cohorte_diploide_euploide
+AES	AES	AES	0.149899058					fuera_cohorte_diploide_euploide
+AET	AET	AET	0.227018686					fuera_cohorte_diploide_euploide
+AEV	AEV	AEV	0.128894423					fuera_cohorte_diploide_euploide
+AFA	AFA	AFA	0.142894943					fuera_cohorte_diploide_euploide
+AFB	AFB	AFB	0.287498135					fuera_cohorte_diploide_euploide
+AFC	AFC	AFC	0.095172825					fuera_cohorte_diploide_euploide
+AFD	AFD	AFD	0.126117297					fuera_cohorte_diploide_euploide
+AFF	AFF	AFF	0.119972609					fuera_cohorte_diploide_euploide
+AFG	AFG	AFG	0.20260036					fuera_cohorte_diploide_euploide
+AFH	AFH	AFH	0.172968789					fuera_cohorte_diploide_euploide
+AFI	AFI	AFI	0.167163904					fuera_cohorte_diploide_euploide
+AFL	AFL	AFL	0.081410711					fuera_cohorte_diploide_euploide
+AFM	AFM	AFM	0.126956296					fuera_cohorte_diploide_euploide
+AFN	AFN	AFN	0.215763815					fuera_cohorte_diploide_euploide
+AFQ	AFQ	AFQ	0.141650013					fuera_cohorte_diploide_euploide
+AFR	AFR	AFR	0.083735517					fuera_cohorte_diploide_euploide
+AFS	AFS	AFS	0.181089842					fuera_cohorte_diploide_euploide
+AFT	AFT	AFT	0.059409635					fuera_cohorte_diploide_euploide
+AFV	AFV	AFV	0.335737402					fuera_cohorte_diploide_euploide
+AGA	AGA	AGA	0.139489087					fuera_cohorte_diploide_euploide
+AGC	AGC	AGC	0.061581047					fuera_cohorte_diploide_euploide
+AGE	AGE	AGE	0.158120157					fuera_cohorte_diploide_euploide
+AGF	AGF	AGF	0.36497403					fuera_cohorte_diploide_euploide
+AGH	AGH	AGH	0.245165355					fuera_cohorte_diploide_euploide
+AGK	AGK	AGK	0.280825283					fuera_cohorte_diploide_euploide
+AGL	AGL	AGL	0.093508266					fuera_cohorte_diploide_euploide
+AGM	AGM	AGM	0.210633356					fuera_cohorte_diploide_euploide
+AGN	AGN	AGN	0.168627295					fuera_cohorte_diploide_euploide
+AGP	AGP	AGP	0.207336516					fuera_cohorte_diploide_euploide
+AGR	AGR	AGR	0.200401066					fuera_cohorte_diploide_euploide
+AGS	AGS	AGS	0.103739379					fuera_cohorte_diploide_euploide
+AGT	AGT	AGT	0.294679851					fuera_cohorte_diploide_euploide
+AGV	AGV	AGV	0.272276923					fuera_cohorte_diploide_euploide
+AHA	AHA	AHA	0.131033131					fuera_cohorte_diploide_euploide
+AHB	AHB	AHB	0.151088913					fuera_cohorte_diploide_euploide
+AHC	AHC	AHC	0.171086457					fuera_cohorte_diploide_euploide
+AHD	AHD	AHD	0.149406862					fuera_cohorte_diploide_euploide
+AHE	AHE	AHE	0.0623399					fuera_cohorte_diploide_euploide
+AHF	AHF	AHF	0.213826035					fuera_cohorte_diploide_euploide
+AHG	AHG	AHG	0.108034662					fuera_cohorte_diploide_euploide
+AHH	AHH	AHH	0.083674049					fuera_cohorte_diploide_euploide
+AHI	AHI	AHI	0.129931056					fuera_cohorte_diploide_euploide
+AHK	AHK	AHK	0.076675181					fuera_cohorte_diploide_euploide
+AHL	AHL	AHL	0.120701483					fuera_cohorte_diploide_euploide
+AHM	AHM	AHM	0.12197217					fuera_cohorte_diploide_euploide
+AHN	AHN	AHN	0.147520888					fuera_cohorte_diploide_euploide
+AHQ	AHQ	AHQ	0.017543834					fuera_cohorte_diploide_euploide
+AHR	AHR	AHR	0.075204486					fuera_cohorte_diploide_euploide
+AHS	AHS	AHS	0.009319244					fuera_cohorte_diploide_euploide
+AHT	AHT	AHT	0.169719431					fuera_cohorte_diploide_euploide
+AHV	AHV	AHV	0.08054137					fuera_cohorte_diploide_euploide
+AIA	AIA	AIA	0.142446553					fuera_cohorte_diploide_euploide
+AIB	AIB	AIB	0.199171059					fuera_cohorte_diploide_euploide
+AIC	AIC	AIC	0.213400465					fuera_cohorte_diploide_euploide
+AIE	AIE	AIE	0.183094555					fuera_cohorte_diploide_euploide
+AIG	AIG	AIG	0.007344047					fuera_cohorte_diploide_euploide
+AII	AII	AII	0.116659342					fuera_cohorte_diploide_euploide
+AIP	AIP	AIP	0.144959824					fuera_cohorte_diploide_euploide
+AKC	AKC	AKC	0.085120208					fuera_cohorte_diploide_euploide
+AKD	AKD	AKD	0.103821565					fuera_cohorte_diploide_euploide
+ALK	ALK	ALK	0.254795845					fuera_cohorte_diploide_euploide
+ALM	ALM	ALM	0.15145882					fuera_cohorte_diploide_euploide
+ALP	ALP	ALP	0.126207088					fuera_cohorte_diploide_euploide
+ALR	ALR	ALR	0.238547241					fuera_cohorte_diploide_euploide
+ALV	ALV	ALV	0.066617608					fuera_cohorte_diploide_euploide
+AMA	AMA	AMA	0.124123158					fuera_cohorte_diploide_euploide
+AMG	AMG	AMG	0.09206801					fuera_cohorte_diploide_euploide
+AMI	AMI	AMI	0.078149565					fuera_cohorte_diploide_euploide
+AMK	AMK	AMK	0.070599557					fuera_cohorte_diploide_euploide
+AML	AML	AML	0.07118219					fuera_cohorte_diploide_euploide
+AMN	AMN	AMN	0.072365413					fuera_cohorte_diploide_euploide
+AMQ	AMQ	AMQ	0.077727452					fuera_cohorte_diploide_euploide
+ANA	ANA	ANA	0.121636336					fuera_cohorte_diploide_euploide
+ANL	ANL	ANL	0.125524333					fuera_cohorte_diploide_euploide
+ANM	ANM	ANM	0.076244428					fuera_cohorte_diploide_euploide
+ANR	ANR	ANR	0.169039041					fuera_cohorte_diploide_euploide
+ANT	ANT	ANT	0.168078955					fuera_cohorte_diploide_euploide
+ANV	ANV	ANV	0.189372899					fuera_cohorte_diploide_euploide
+APD	APD	APD	0.220843724					fuera_cohorte_diploide_euploide
+APE	APE	APE	0.117525925					fuera_cohorte_diploide_euploide
+APG	APG	APG	0.096749321					fuera_cohorte_diploide_euploide
+API	API	API	0.127970882					fuera_cohorte_diploide_euploide
+APK	APK	APK	0.105004039					fuera_cohorte_diploide_euploide
+APM	APM	APM	0.103671797					fuera_cohorte_diploide_euploide
+APN	APN	APN	0.089596112					fuera_cohorte_diploide_euploide
+APP	APP	APP	0.005079676					fuera_cohorte_diploide_euploide
+APR	APR	APR	0.065932523					fuera_cohorte_diploide_euploide
+APS	APS	APS	0.090623301					fuera_cohorte_diploide_euploide
+APT	APT	APT	0.172859239					fuera_cohorte_diploide_euploide
+AQD	AQD	AQD	0.087192634					fuera_cohorte_diploide_euploide
+AQH	AQH	AQH	0.203263536					fuera_cohorte_diploide_euploide
+AQM	AQM	AQM	0.08854734					fuera_cohorte_diploide_euploide
+AQP	AQP	AQP	0.068690208					fuera_cohorte_diploide_euploide
+AQQ	AQQ	AQQ	0.0686374					fuera_cohorte_diploide_euploide
+AQR	AQR	AQR	0.206617577					fuera_cohorte_diploide_euploide
+AQS	AQS	AQS	0.063255786					fuera_cohorte_diploide_euploide
+AQT	AQT	AQT	0.020075561					fuera_cohorte_diploide_euploide
+ARA	ARA	ARA	0.081366276					fuera_cohorte_diploide_euploide
+ARB	ARB	ARB	0.014996969					fuera_cohorte_diploide_euploide
+ARC	ARC	ARC	0.119889348					fuera_cohorte_diploide_euploide
+ARE	ARE	ARE	0.08222191					fuera_cohorte_diploide_euploide
+ARH	ARH	ARH	0.026035755					fuera_cohorte_diploide_euploide
+ARI	ARI	ARI	0.250438603					fuera_cohorte_diploide_euploide
+ARK	ARK	ARK	0.204874144					fuera_cohorte_diploide_euploide
+ARL	ARL	ARL	0.097566844					fuera_cohorte_diploide_euploide
+ARN	ARN	ARN	0.057939898					fuera_cohorte_diploide_euploide
+ARP	ARP	ARP	0.203012535					fuera_cohorte_diploide_euploide
+ARR	ARR	ARR	0.0					fuera_cohorte_diploide_euploide
+ARS	ARS	ARS	0.129993939					fuera_cohorte_diploide_euploide
+ARV	ARV	ARV	0.072646245					fuera_cohorte_diploide_euploide
+ASA	ASA	ASA	0.098152791					fuera_cohorte_diploide_euploide
+ASC	ASC	ASC	0.062281514					fuera_cohorte_diploide_euploide
+ASG	ASG	ASG	0.174426259					fuera_cohorte_diploide_euploide
+ASH	ASH	ASH	0.020943739					fuera_cohorte_diploide_euploide
+ASL	ASL	ASL	0.23570371					fuera_cohorte_diploide_euploide
+ASM	ASM	ASM	0.079074711					fuera_cohorte_diploide_euploide
+ASP	ASP	ASP						fenotipo_ausente
+ASV	ASV	ASV	0.235140863					fuera_cohorte_diploide_euploide
+ATB	ATB	ATB	0.160349072					fuera_cohorte_diploide_euploide
+ATC	ATC	ATC	0.221905412					fuera_cohorte_diploide_euploide
+ATQ	ATQ	ATQ	0.189269904					fuera_cohorte_diploide_euploide
+ATV	ATV	ATV	0.062354523					fuera_cohorte_diploide_euploide
+AVB	AVB	AVB	0.03861013					fuera_cohorte_diploide_euploide
+AVC	AVC	AVC	0.068482189					fuera_cohorte_diploide_euploide
+AVD	AVD	AVD	0.075315337					fuera_cohorte_diploide_euploide
+AVH	AVH	AVH	0.107283463					fuera_cohorte_diploide_euploide
+AVL	AVL	AVL	0.065479097					fuera_cohorte_diploide_euploide
+AVM	AVM	AVM	0.118378805					fuera_cohorte_diploide_euploide
+AVN	AVN	AVN	0.150564546					fuera_cohorte_diploide_euploide
+AVP	AVP	AVP	0.137263547					fuera_cohorte_diploide_euploide
+AVQ	AVQ	AVQ	0.101280097					fuera_cohorte_diploide_euploide
+AVR	AVR	AVR	0.086526005					fuera_cohorte_diploide_euploide
+AVS	AVS	AVS	0.068032483					fuera_cohorte_diploide_euploide
+AVT	AVT	AVT	0.0698591					fuera_cohorte_diploide_euploide
+AVV	AVV	AVV	0.131088139					fuera_cohorte_diploide_euploide
+BAA	BAA	BAA	0.107155606					fuera_cohorte_diploide_euploide
+BAB	BAB	BAB	0.099554225					fuera_cohorte_diploide_euploide
+BAC	BAC	BAC	0.098440601					fuera_cohorte_diploide_euploide
+BAD	BAD	BAD	0.107910473					fuera_cohorte_diploide_euploide
+BAE	BAE	BAE	0.090247866					fuera_cohorte_diploide_euploide
+BBC	BBC	BBC	0.083565366					fuera_cohorte_diploide_euploide
+BBD	BBD	BBD	0.039857953					fuera_cohorte_diploide_euploide
+BBE	BBE	BBE	0.065113762					fuera_cohorte_diploide_euploide
+BBG	BBG	BBG	0.293344754					fuera_cohorte_diploide_euploide
+BBL	BBL	BBL	0.122976928					fuera_cohorte_diploide_euploide
+BBT	BBT	BBT	0.152823436					fuera_cohorte_diploide_euploide
+BBV	BBV	BBV	0.204728132					fuera_cohorte_diploide_euploide
+BCI	BCI	BCI	0.078799415					fuera_cohorte_diploide_euploide
+BCN	BCN	BCN	0.165628026					fuera_cohorte_diploide_euploide
+BCR	BCR	BCR	0.112726948					fuera_cohorte_diploide_euploide
+BDA	BDA	BDA	0.306558769					fuera_cohorte_diploide_euploide
+BDC	BDC	BDC	0.080548924					fuera_cohorte_diploide_euploide
+BDE	BDE	BDE	0.125671747					fuera_cohorte_diploide_euploide
+BDF	BDF	BDF	0.126835005					fuera_cohorte_diploide_euploide
+BDG	BDG	BDG	0.111098147					fuera_cohorte_diploide_euploide
+BDI	BDI	BDI	0.226676231					fuera_cohorte_diploide_euploide
+BDK	BDK	BDK	0.113054474					fuera_cohorte_diploide_euploide
+BEC	BEC	BEC	0.107103109					fuera_cohorte_diploide_euploide
+BEG	BEG	BEG	0.141791311					fuera_cohorte_diploide_euploide
+BEI	BEI	BEI	0.126387837					fuera_cohorte_diploide_euploide
+BEK	BEK	BEK	0.05182489					fuera_cohorte_diploide_euploide
+BEM	BEM	BEM	0.073084507					fuera_cohorte_diploide_euploide
+BEN	BEN	BEN	0.131522275					fuera_cohorte_diploide_euploide
+BFE	BFE	BFE	0.185475904					fuera_cohorte_diploide_euploide
+BFG	BFG	BFG	0.169467456					fuera_cohorte_diploide_euploide
+BFM	BFM	BFM	0.159208582					fuera_cohorte_diploide_euploide
+BFN	BFN	BFN	0.130890003					fuera_cohorte_diploide_euploide
+BFV	BFV	BFV	0.031028375					fuera_cohorte_diploide_euploide
+BGF	BGF	BGF						fenotipo_ausente
+BGG	BGG	BGG	0.070856398					fuera_cohorte_diploide_euploide
+BGR	BGR	BGR	0.044416951					fuera_cohorte_diploide_euploide
+BGS	BGS	BGS						fuera_cohorte_diploide_euploide
+BHA	BHA	BHA	0.138909782					fuera_cohorte_diploide_euploide
+BHE	BHE	BHE	0.192548657					fuera_cohorte_diploide_euploide
+BHL	BHL	BHL						fenotipo_ausente
+BHQ	BHQ	BHQ						fenotipo_ausente
+BID	BID	BID						fenotipo_ausente
+BIG	BIG	BIG	0.243125734					fuera_cohorte_diploide_euploide
+BIP	BIP	BIP	0.132454918					fuera_cohorte_diploide_euploide
+BIQ	BIQ	BIQ	0.182707474					fuera_cohorte_diploide_euploide
+BIR	BIR	BIR						fenotipo_ausente
+BKG	BKG	BKG						fenotipo_ausente
+BKN	BKN	BKN						fenotipo_ausente
+BKP	BKP	BKP	0.157397652					fuera_cohorte_diploide_euploide
+BLQ	BLQ	BLQ	0.128996171					fuera_cohorte_diploide_euploide
+BME	BME	BME	0.084984871					fuera_cohorte_diploide_euploide
+BMF	BMF	BMF	0.269252366					fuera_cohorte_diploide_euploide
+BMG	BMG	BMG	0.074685727					fuera_cohorte_diploide_euploide
+BML	BML	BML	0.304487924					fuera_cohorte_diploide_euploide
+BMM	BMM	BMM	0.135792582					fuera_cohorte_diploide_euploide
+BMQ	BMQ	BMQ	0.115468843					fuera_cohorte_diploide_euploide
+BNG	BNG	BNG	0.163317428					fuera_cohorte_diploide_euploide
+BPA	BPA	BPA	0.140483261					fuera_cohorte_diploide_euploide
+BPG	BPG	BPG	0.117195613					fuera_cohorte_diploide_euploide
+BPH	BPH	BPH	0.098117181					fuera_cohorte_diploide_euploide
+BPI	BPI	BPI	0.037453633					fuera_cohorte_diploide_euploide
+BPP	BPP	BPP	0.201131662					fuera_cohorte_diploide_euploide
+BPR	BPR	BPR	0.135573317					fuera_cohorte_diploide_euploide
+BRG	BRG	BRG	0.059192632					fuera_cohorte_diploide_euploide
+BRL	BRL	BRL	0.245460977					fuera_cohorte_diploide_euploide
+BRM	BRM	BRM	0.015415158					fuera_cohorte_diploide_euploide
+BRP	BRP	BRP	0.106578595					fuera_cohorte_diploide_euploide
+BRQ	BRQ	BRQ	0.03934543					fuera_cohorte_diploide_euploide
+BSI	BSI	BSI	0.267162384					fuera_cohorte_diploide_euploide
+BTA	BTA	BTA	0.177287223					fuera_cohorte_diploide_euploide
+BTB	BTB	BTB	0.023298391					fuera_cohorte_diploide_euploide
+BTD	BTD	BTD	0.113762649					fuera_cohorte_diploide_euploide
+BTE	BTE	BTE	0.087053208					fuera_cohorte_diploide_euploide
+BTF	BTF	BTF	0.171625181					fuera_cohorte_diploide_euploide
+BTS	BTS	BTS	0.188586942					fuera_cohorte_diploide_euploide
+BVE	BVE	BVE	0.209497457					fuera_cohorte_diploide_euploide
+CAH	CAH	CAH	0.121658568					fuera_cohorte_diploide_euploide
+CAN	CAN	CAN	0.135306413					fuera_cohorte_diploide_euploide
+CAV	CAV	CAV	0.128495305					fuera_cohorte_diploide_euploide
+CBF	CBF	CBF	0.09799623					fuera_cohorte_diploide_euploide
+CBK	CBK	CBK	0.073655836					fuera_cohorte_diploide_euploide
+CBR	CBR	CBR	0.099161756					fuera_cohorte_diploide_euploide
+CCH	CCH	CCH	0.143468025					fuera_cohorte_diploide_euploide
+CDA	CDA	CDA	0.10142725					fuera_cohorte_diploide_euploide
+CDC	CDC	CDC	0.200123455					fuera_cohorte_diploide_euploide
+CDK	CDK	CDK	0.061004906					fuera_cohorte_diploide_euploide
+CDN	CDN	CDN	0.051719008					fuera_cohorte_diploide_euploide
+CEA	CEA	CEA	0.079220932					fuera_cohorte_diploide_euploide
+CEB	CEB	CEB	0.233424408					fuera_cohorte_diploide_euploide
+CEM	CEM	CEM	0.131363985					fuera_cohorte_diploide_euploide
+CEN	CEN	CEN	0.080159734					fuera_cohorte_diploide_euploide
+CEP	CEP	CEP	0.163315594					fuera_cohorte_diploide_euploide
+CES	CES	CES	0.173450227					fuera_cohorte_diploide_euploide
+CET	CET	CET	0.100222396					fuera_cohorte_diploide_euploide
+CEV	CEV	CEV	0.105976198					fuera_cohorte_diploide_euploide
+CFB	CFB	CFB	0.181407423					fuera_cohorte_diploide_euploide
+CFC	CFC	CFC	0.213532065					fuera_cohorte_diploide_euploide
+CFD	CFD	CFD	0.093743814					fuera_cohorte_diploide_euploide
+CFG	CFG	CFG	0.115698318					fuera_cohorte_diploide_euploide
+CFH	CFH	CFH						fuera_cohorte_diploide_euploide
+CFI	CFI	CFI	0.104647113					fuera_cohorte_diploide_euploide
+CFM	CFM	CFM	0.025152942					fuera_cohorte_diploide_euploide
+CFN	CFN	CFN	0.139853066					fuera_cohorte_diploide_euploide
+CFP	CFP	CFP	0.07250444					fuera_cohorte_diploide_euploide
+CFS	CFS	CFS	0.037522689					fuera_cohorte_diploide_euploide
+CFT	CFT	CFT	0.075173874					fuera_cohorte_diploide_euploide
+CFV	CFV	CFV	0.096465662					fuera_cohorte_diploide_euploide
+CGC	CGC	CGC	0.10183406					fuera_cohorte_diploide_euploide
+CGH	CGH	CGH	0.07734709					fuera_cohorte_diploide_euploide
+CHH	CHH	CHH	0.06061236					fuera_cohorte_diploide_euploide
+CHK	CHK	CHK	0.155059815					fuera_cohorte_diploide_euploide
+CHL	CHL	CHL	0.230556449					fuera_cohorte_diploide_euploide
+CHV	CHV	CHV	0.095573641					fuera_cohorte_diploide_euploide
+CIE	CIE	CIE	0.077546304					fuera_cohorte_diploide_euploide
+CIK	CIK	CIK	0.204242459					fuera_cohorte_diploide_euploide
+CIM	CIM	CIM	0.014249222					fuera_cohorte_diploide_euploide
+CIP	CIP	CIP	0.028294096					fuera_cohorte_diploide_euploide
+CIQ	CIQ	CIQ	0.028487894					fuera_cohorte_diploide_euploide
+CKK	CKK	CKK	0.062846877					fuera_cohorte_diploide_euploide
+CKR	CKR	CKR	0.145252122					fuera_cohorte_diploide_euploide
+CKS	CKS	CKS	0.099790649					fuera_cohorte_diploide_euploide
+CLA	CLA	CLA	0.101555306					fuera_cohorte_diploide_euploide
+CLC	CLC	CLC	0.246335545					fuera_cohorte_diploide_euploide
+CLD	CLD	CLD	0.112100185					fuera_cohorte_diploide_euploide
+CLH	CLH	CLH	0.20414189					fuera_cohorte_diploide_euploide
+CLK	CLK	CLK	0.070868048					fuera_cohorte_diploide_euploide
+CLM	CLM	CLM	0.030890678					fuera_cohorte_diploide_euploide
+CLQ	CLQ	CLQ	0.218716467					fuera_cohorte_diploide_euploide
+CLT	CLT	CLT	0.031523953					fuera_cohorte_diploide_euploide
+CLV	CLV	CLV	0.092471178					fuera_cohorte_diploide_euploide
+CMB	CMB	CMB	0.086202426					fuera_cohorte_diploide_euploide
+CMC	CMC	CMC	0.077166432					fuera_cohorte_diploide_euploide
+CMD	CMD	CMD	0.095287196					fuera_cohorte_diploide_euploide
+CME	CME	CME	0.127717517					fuera_cohorte_diploide_euploide
+CMF	CMF	CMF	0.079796614					fuera_cohorte_diploide_euploide
+CMG	CMG	CMG	0.113460147					fuera_cohorte_diploide_euploide
+CML	CML	CML	0.087807543					fuera_cohorte_diploide_euploide
+CMM	CMM	CMM	0.083329369					fuera_cohorte_diploide_euploide
+CMN	CMN	CMN	0.022366598					fuera_cohorte_diploide_euploide
+CNL	CNL	CNL	0.108956193					fuera_cohorte_diploide_euploide
+CNV	CNV	CNV	0.124789551					fuera_cohorte_diploide_euploide
+CPB	CPB	CPB	0.150679034					fuera_cohorte_diploide_euploide
+CPD	CPD	CPD	0.205195542					fuera_cohorte_diploide_euploide
+CPE	CPE	CPE	0.156627922					fuera_cohorte_diploide_euploide
+CPF	CPF	CPF	0.170135748					fuera_cohorte_diploide_euploide
+CPQ	CPQ	CPQ	0.18706812					fuera_cohorte_diploide_euploide
+CPR	CPR	CPR	0.19335812					fuera_cohorte_diploide_euploide
+CPS	CPS	CPS	0.056271195					fuera_cohorte_diploide_euploide
+CPT	CPT	CPT	0.104366605					fuera_cohorte_diploide_euploide
+CQQ	CQQ	CQQ	0.077092823					fuera_cohorte_diploide_euploide
+CQR	CQR	CQR	0.10799108					fuera_cohorte_diploide_euploide
+CRA	CRA	CRA	0.074339084					fuera_cohorte_diploide_euploide
+CRE	CRE	CRE	0.208259015					fuera_cohorte_diploide_euploide
+CRI	CRI	CRI	0.209165096					fuera_cohorte_diploide_euploide
+SACE_YAL	SACE_YAL	SACE_YAL						fenotipo_ausente
+SACE_YAP	SACE_YAP	SACE_YAP	0.095269759					fuera_cohorte_diploide_euploide
+SACE_YBA	SACE_YBA	SACE_YBA						fenotipo_ausente
+SACE_YBB	SACE_YBB	SACE_YBB						fenotipo_ausente
+SACE_YBJ	SACE_YBJ	SACE_YBJ	0.210959636					filtrado_genotipico
+SACE_YBM	SACE_YBM	SACE_YBM						fenotipo_ausente
+SACE_YBN	SACE_YBN	SACE_YBN						fenotipo_ausente
+SACE_YBO	SACE_YBO	SACE_YBO						fenotipo_ausente
+SACE_YBP	SACE_YBP	SACE_YBP						fenotipo_ausente
+SACE_YCD	SACE_YCD	SACE_YCD	0.055953697					fuera_cohorte_diploide_euploide
+SACE_YCJ	SACE_YCJ	SACE_YCJ						fuera_cohorte_diploide_euploide
+SACE_YCL	SACE_YCL	SACE_YCL	0.195621339					filtrado_genotipico
+SACE_YCS	SACE_YCS	SACE_YCS						fenotipo_ausente
+SACE_YCT	SACE_YCT	SACE_YCT						fenotipo_ausente
+SACE_YCU	SACE_YCU	SACE_YCU						fenotipo_ausente
+SACE_YCV	SACE_YCV	SACE_YCV						fuera_cohorte_diploide_euploide
+SACE_YCW	SACE_YCW	SACE_YCW						fenotipo_ausente
+SACE_YCX	SACE_YCX	SACE_YCX						fenotipo_ausente
+SACE_YCY	SACE_YCY	SACE_YCY						fenotipo_ausente
+SACE_YCZ	SACE_YCZ	SACE_YCZ						fenotipo_ausente
+SACE_YDA	SACE_YDA	SACE_YDA						fenotipo_ausente
+SACE_YDB	SACE_YDB	SACE_YDB						fenotipo_ausente
+SACE_YDC	SACE_YDC	SACE_YDC						fenotipo_ausente
+SACE_YDD	SACE_YDD	SACE_YDD						fenotipo_ausente
+SACE_YDE	SACE_YDE	SACE_YDE						fenotipo_ausente
+SACE_YDF	SACE_YDF	SACE_YDF						fenotipo_ausente
+SACE_YDG	SACE_YDG	SACE_YDG						fenotipo_ausente
+SACE_YDH	SACE_YDH	SACE_YDH						fuera_cohorte_diploide_euploide
+SACE_YDI	SACE_YDI	SACE_YDI						fenotipo_ausente
+SACE_YDJ	SACE_YDJ	SACE_YDJ						fuera_cohorte_diploide_euploide
+SACE_YDK	SACE_YDK	SACE_YDK						fenotipo_ausente
+SACE_YDL	SACE_YDL	SACE_YDL						fenotipo_ausente

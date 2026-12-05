@@ -1,0 +1,15 @@
+channels: [conda-forge, bioconda, nodefaults]
+dependencies:
+  - python=3.11
+  - fastp=0.23.4
+  - multiqc=1.25.1
+  - bwa=0.7.18
+  - samtools=1.21
+  - bcftools=1.21
+  - snpeff=5.2
+  - plink2=2.0.0a.6.9
+  - pandas=2.2
+  - numpy=1.26
+  - scipy=1.13
+  - matplotlib=3.9
+  - xlrd=2.0
