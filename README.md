@@ -102,17 +102,6 @@ Las figuras adicionales de la rama exploratoria están disponibles como [PCA](ev
 
 Las carpetas `results/` y `figures/` se generan en cada corrida. `evidence/` conserva los productos de la corrida documentada, incluyendo la tabla de GWAS y la auditoría de correspondencia. La revisión académica puede seguir los IDs desde el manifiesto hasta las muestras del VCF y las tablas de PLINK. El [perfil de ejecución](evidence/metadata/run_profile.tsv) registra los parámetros y las versiones. El procesamiento de los diez FASTQ completos queda disponible con `read_pairs: 0`.
 
-## Publicar la entrega
-
-Crea un repositorio vacío en GitHub y ejecuta estos comandos en la carpeta extraída. Da acceso al docente si el repositorio es privado. En Classroom, adjunta el enlace a la raíz del repositorio y presiona **Entregar**.
-
-```bash
-git init -b main
-git add .
-git commit -m "Entrega del pipeline 1002 Yeast Genomes"
-git remote add origin https://github.com/USUARIO/fastq-to-gwas.git
-git push -u origin main
-```
 
 ## Fuentes
 
